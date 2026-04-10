@@ -45,7 +45,9 @@ func main() {
 
 	for i, m := range tasks {
 		fmt.Printf("\n---\nDay %d\n", i+1)
+		fmt.Print("Part1: ")
 		m.Task1()
+		fmt.Print("Part2: ")
 		m.Task2()
 	}
 }
