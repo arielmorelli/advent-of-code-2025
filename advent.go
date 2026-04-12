@@ -5,7 +5,7 @@ import (
 
 	d01 "github.com/arielmorelli/advent-of-code-2025/day01"
 	d02 "github.com/arielmorelli/advent-of-code-2025/day02"
-	// d03 "github.com/arielmorelli/advent-of-code-2025/day03"
+	d03 "github.com/arielmorelli/advent-of-code-2025/day03"
 	// d04 "github.com/arielmorelli/advent-of-code-2025/day04"
 	// d05 "github.com/arielmorelli/advent-of-code-2025/day05"
 	// d06 "github.com/arielmorelli/advent-of-code-2025/day06"
@@ -42,6 +42,7 @@ func main() {
 	tasks := []DayTask{
 		d01.Runner{},
 		d02.Runner{},
+		d03.Runner{},
 	}
 
 	for i, m := range tasks {

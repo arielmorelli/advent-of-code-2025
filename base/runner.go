@@ -1,9 +1,17 @@
 // Package base provides base for solutions
 package base
 
+import (
+	"fmt"
+
+	"github.com/arielmorelli/advent-of-code-2025/utils"
+)
+
 type Runner struct{}
 
 func (r Runner) Task1() error {
+	rawLines := utils.ReadFileFromModule("day01/input1")
+	fmt.Println(rawLines)
 	return nil
 }
 
