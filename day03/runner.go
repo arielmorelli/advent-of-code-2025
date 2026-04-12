@@ -1,5 +1,5 @@
-// Package base provides base for solutions
-package base
+// Package day provides the solution for the given day
+package day
 
 import (
 	"fmt"

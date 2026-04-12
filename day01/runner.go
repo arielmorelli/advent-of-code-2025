@@ -1,5 +1,5 @@
-// Package day01 provides the solution for the day 01
-package day01
+// Package day provides the solution for the given day
+package day
 
 import (
 	"fmt"
