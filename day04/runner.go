@@ -13,7 +13,7 @@ type pos struct {
 
 type Runner struct{}
 
-func (r Runner) Task1() error {
+func (r Runner) Task1() {
 	rawLines := utils.ReadFileFromModule("day04/input1")
 	matrix := toMatrix(rawLines)
 
@@ -27,10 +27,10 @@ func (r Runner) Task1() error {
 	}
 
 	fmt.Println(count)
-	return nil
+
 }
 
-func (r Runner) Task2() error {
+func (r Runner) Task2() {
 	rawLines := utils.ReadFileFromModule("day04/input1")
 	matrix := toMatrix(rawLines)
 
@@ -58,7 +58,7 @@ func (r Runner) Task2() error {
 	}
 
 	fmt.Println(count)
-	return nil
+
 }
 
 func toMatrix(s []string) [][]byte {

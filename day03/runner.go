@@ -9,7 +9,7 @@ import (
 
 type Runner struct{}
 
-func (r Runner) Task1() error {
+func (r Runner) Task1() {
 	rawLines := utils.ReadFileFromModule("day03/input1")
 
 	sum := 0
@@ -27,10 +27,10 @@ func (r Runner) Task1() error {
 	}
 
 	fmt.Println(sum)
-	return nil
+
 }
 
-func (r Runner) Task2() error {
+func (r Runner) Task2() {
 	rawLines := utils.ReadFileFromModule("day03/input1")
 
 	sum := 0
@@ -56,7 +56,7 @@ func (r Runner) Task2() error {
 	}
 
 	fmt.Println(sum)
-	return nil
+
 }
 
 func findIndexOfHighestValue(s string) int {

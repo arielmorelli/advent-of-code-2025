@@ -10,7 +10,7 @@ import (
 
 type Runner struct{}
 
-func (r Runner) Task1() error {
+func (r Runner) Task1() {
 	var direction byte
 	var toRotate, signal, total0 int
 
@@ -44,10 +44,10 @@ func (r Runner) Task1() error {
 	}
 
 	fmt.Println(total0)
-	return nil
+
 }
 
-func (r Runner) Task2() error {
+func (r Runner) Task2() {
 	var direction byte
 	var toRotate, step, total0 int
 
@@ -87,7 +87,7 @@ func (r Runner) Task2() error {
 	}
 
 	fmt.Println(total0)
-	return nil
+
 }
 
 func getMove(s string) (byte, int) {

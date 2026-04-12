@@ -9,7 +9,7 @@ import (
 
 type Runner struct{}
 
-func (r Runner) Task1() error {
+func (r Runner) Task1() {
 	var sum int
 
 	rawLines := utils.ReadFileFromModule("day02/input1")
@@ -27,10 +27,10 @@ func (r Runner) Task1() error {
 		}
 	}
 	fmt.Println(sum)
-	return nil
+
 }
 
-func (r Runner) Task2() error {
+func (r Runner) Task2() {
 	var sum int
 
 	rawLines := utils.ReadFileFromModule("day02/input1")
@@ -48,7 +48,7 @@ func (r Runner) Task2() error {
 		}
 	}
 	fmt.Println(sum)
-	return nil
+
 }
 
 func isMirrored(s string) bool {

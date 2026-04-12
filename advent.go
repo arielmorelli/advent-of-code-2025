@@ -32,8 +32,8 @@ import (
 )
 
 type DayTask interface {
-	Task1() error
-	Task2() error
+	Task1()
+	Task2()
 }
 
 func main() {

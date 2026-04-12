@@ -9,12 +9,12 @@ import (
 
 type Runner struct{}
 
-func (r Runner) Task1() error {
+func (r Runner) Task1() {
 	rawLines := utils.ReadFileFromModule("day01/input1")
 	fmt.Println(rawLines)
-	return nil
+
 }
 
-func (r Runner) Task2() error {
-	return nil
+func (r Runner) Task2() {
+
 }
