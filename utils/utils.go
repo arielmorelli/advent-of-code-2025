@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 	"path"
+	"strconv"
 	"strings"
 )
 
@@ -17,4 +18,17 @@ func ReadFileFromModule(s string) []string {
 		panic(fmt.Sprintf("Couldn't load %s", s))
 	}
 	return strings.Split(string(content), "\n")
+}
+
+func SplitString(s string, separator byte) []string {
+	return strings.Split(s, string(separator))
+}
+
+func Atoi(s string) int {
+	val, _ := strconv.Atoi(s)
+	return val
+}
+
+func Itoa(v int) string {
+	return strconv.Itoa(v)
 }
